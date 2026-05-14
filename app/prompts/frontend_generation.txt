@@ -1,0 +1,19 @@
+Use the screenshot and this analysis to generate clean standalone static frontend code.
+
+Analysis:
+{analysis}
+
+Additional user instructions:
+{instructions}
+
+Return only the structured fields requested by the schema:
+- html: a complete HTML document
+- css: all styling and responsive rules
+- js: minimal JavaScript for visible or strongly implied interactions
+
+Rules:
+- html must link ./style.css and ./script.js.
+- Do not reference external images, fonts, frameworks, CDNs, or build tools.
+- Approximate missing assets with CSS, gradients, shapes, or labeled placeholders.
+- Prefer semantic HTML and accessible labels where possible.
+- The generated files must work when index.html is opened next to style.css and script.js.

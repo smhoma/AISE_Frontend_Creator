@@ -1,0 +1,14 @@
+Analyze this webpage screenshot for faithful static frontend reconstruction.
+
+Return structured details that are directly visible or strongly implied:
+- page structure and visible regions
+- typography, colors, spacing, borders, shadows, and layout behavior
+- visible text and component hierarchy
+- likely responsive behavior for desktop and mobile
+- visible or strongly implied interactions only
+- assets that cannot be recovered and how to approximate them with CSS or placeholders
+
+Do not invent backend behavior, hidden screens, real links, external assets, frameworks, CDNs, or unavailable fonts.
+
+Additional user instructions:
+{instructions}
